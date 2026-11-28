@@ -1,5 +1,5 @@
 # churn-prediction-sklearn
-Data analyst portfolio: ML churn prediction (scikit-learn), PySpark sales analytics, and an agentic AI SQL analyst. Python, SQL, Spark, DuckDB.  Shorter:
+Data analyst portfolio: ML churn prediction (scikit-learn),
 # Customer Churn Prediction
 
 Predict which streaming-service customers are likely to cancel, explain why, and estimate the value of a retention campaign.
